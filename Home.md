@@ -1,3 +1,5 @@
+## AI Related Content
+
 Show readers pages about the same topic. The module uses your site’s vector search index to find related content and can give recent popular matches a ranking boost.
 
 ## Requirements
